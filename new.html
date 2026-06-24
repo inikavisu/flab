@@ -1,0 +1,16 @@
+<html>
+<head>
+<title>dynamic content</title>
+</head>
+<body>
+<h2 id="message">welcome!</h2>
+<button onclick="changetext()">click me</button>
+<h2 id="message">welcome!</h2>
+<button onclick="changetext()">click me</button>
+<script>
+function changetext(){
+document.getElementById("message").innerHTML=new Date();
+}
+
+</body>
+</html>

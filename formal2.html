@@ -1,0 +1,32 @@
+<html>
+<head>
+<title>form validation</title>
+</head>
+<body>
+<h2>registriation form</h2>
+<form>
+name:
+<input type="text"name="name"reqired>
+<br><br>
+email:
+<input type="email"name="email"reqired>
+<br><br>
+password:
+<input type="password"name="password" minlength="6required">
+<br><br>
+age:
+<input type="age"name="age"min="18"max="58"required>
+<br><br>
+tel:
+<input type="tel"pattern=["0-9]{10}"required>
+<br><br>
+<input type="sumbit"value="click">
+</form>
+<script>
+function changetext()
+{
+document.getElementById("message").innerHTML="hello,freshers!";
+}
+</script>
+</body>
+</html>
